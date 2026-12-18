@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org">
+<suite name="VMEDULIFE QA Automation Suite" verbose="1">
+    <test name="End-to-End Portal Functional Tests">
+        <classes>
+            <class name="com.vmedulife.qa.tests.LoginTest"/>
+            <class name="com.vmedulife.qa.tests.DashboardWorkflowTest"/>
+        </classes>
+    </test>
+</suite>
